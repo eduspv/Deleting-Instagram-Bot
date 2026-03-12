@@ -34,8 +34,8 @@ pip install selenium
 ### 1. Baixe ou clone o projeto
 
 ```bash
-git clone https://github.com/seu-usuario/instagram-cleaner.git
-cd instagram-cleaner
+git clone https://github.com/eduspv/Deleting-Instagram-Bot.git
+cd Deleting-Instagram-Bot
 ```
 
 Ou apenas coloque os arquivos em uma pasta local.
@@ -68,10 +68,10 @@ instagram-cleaner/
 
 ### Remover curtidas
 
-Salve o primeiro script como `remove_likes.py` e execute:
+Salve o primeiro script como `Delete-likes.py` e execute:
 
 ```bash
-python remove_likes.py
+python Delete-likes.py
 ```
 
 Passos:
@@ -84,10 +84,10 @@ Passos:
 
 ### Remover comentários
 
-Salve o segundo script como `remove_comments.py` e execute:
+Salve o segundo script como `Delete-comments.py` e execute:
 
 ```bash
-python remove_comments.py
+python Delete-comments.py
 ```
 
 Passos:
